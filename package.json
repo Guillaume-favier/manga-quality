@@ -1,0 +1,30 @@
+{
+  "name": "manga-quality",
+  "version": "0.1.0",
+  "description": "Local, read-only quality analysis for Paperback CBZ downloads",
+  "type": "module",
+  "bin": {
+    "manga-quality": "./src/cli.ts"
+  },
+  "scripts": {
+    "manga-quality": "node src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "scan": "node src/cli.ts scan",
+    "score": "node src/cli.ts score",
+    "calibrate": "node src/cli.ts calibrate",
+    "report": "node src/cli.ts report"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "yauzl": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/yauzl": "^3.4.0",
+    "typescript": "^7.1.2"
+  }
+}
